@@ -1,0 +1,8 @@
+{
+  "name": "KrishiSahay AI",
+  "description": "An AI-powered agricultural assistant for Indian farmers, providing expert advice on crops, pests, fertilizers, and government schemes through text, image analysis, and real-time voice interaction.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
